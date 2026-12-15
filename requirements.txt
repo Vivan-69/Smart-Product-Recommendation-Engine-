@@ -1,9 +1,0 @@
-numpy>=1.24
-pandas>=2.0
-matplotlib>=3.7
-scikit-learn>=1.2
-tqdm>=4.65
-Pillow>=9.5
-kaggle>=1.6
-torch>=2.0
-git+https://github.com/openai/CLIP.git
